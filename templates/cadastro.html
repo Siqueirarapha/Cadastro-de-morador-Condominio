@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='cadastro.css') }}">
+    <title>Cadastro de morador</title>
+
+</head>
+<body>
+    <h1>Cadastro de morador do Condominio Costa do sol</h1>
+    <form action="/submit" method="post">
+        <label for="nome">Nome:</label><br>
+        <input type="text" id="nome" name="nome" required><br><br>
+
+        <label for="cpf">CPF:</label><br>
+        <input type="text" id="cpf" name="cpf" required><br><br>
+
+        <label for="data_nascimento">Data de Nascimento:</label><br>
+        <input type="date" id="data_nascimento" name="data_nascimento" required><br><br>
+
+        <label for="telefone">Telefone:</label><br>
+        <input type="tel" id="telefone" name="telefone" required><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="bloco">Bloco</label><br>
+        <input type="text" id="bloco" name="bloco" required><br><br>
+
+        <label for="apartamento">Apartamento:</label><br>
+        <input type="text" id="apartamento" name="apartamento" required><br><br>
+
+
+
+
+        <input type="submit" value="Cadastrar">
+        <button><a href="http://127.0.0.1:5000/moradores">Ver lista de moradores</a></button>
+    </form>
+    
+</body>
+</html>

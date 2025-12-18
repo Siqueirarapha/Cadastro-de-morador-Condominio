@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='lista.css') }}">
+    <title>Lista de Moradores</title>
+</head>
+<body>
+    <h1>Moradores Cadastrados</h1>
+    <a href="/">← Voltar para o Cadastro</a>
+    <hr>
+    
+    {% if moradores %}
+    <table border="1">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nome</th>
+                <th>CPF</th>
+                <th>Telefone</th>
+                <th>Email</th>
+                <th>Bloco</th>
+                <th>Apto</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for morador in moradores %}
+            <tr>
+                <td>{{ morador[0] }}</td>
+                <td>{{ morador[1] }}</td>
+                <td>{{ morador[2] }}</td>
+                <td>{{ morador[4] }}</td>
+                <td>{{ morador[5] }}</td>
+                <td>{{ morador[6] }}</td>
+                <td>{{ morador[7] }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    {% else %}
+    <p>Nenhum morador cadastrado ainda.</p>
+    {% endif %}
+
+    <button> editar <a href="http://
+
+</body>
+</html>
